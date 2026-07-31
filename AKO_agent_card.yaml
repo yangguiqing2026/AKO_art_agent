@@ -1,5 +1,7 @@
 # ============================================
 # Author: AKO_studio
+category: ['creative', 'design']
+interface_type: cli
 # Agent Card for: AKO_art_agent
 # Generated: 2026-07-30
 # ============================================
@@ -7,11 +9,11 @@
 agent_id: "AKO_art_agent"
 name: "Ako Art Agent"
 version: "1.0.0"
-author: "AKO_studio"
+author: AKO_studio
 created_date: "2026-07-30"
 status: "active"
 
-description: "Ako Art Agent Agent for AKO fleet automation."
+description: "AKO Art Agent for AKO fleet automation."
 
 capabilities:
   - "Automated task processing"
@@ -35,3 +37,5 @@ registry:
 tags:
   - "art"
   - "image"
+
+entry_point: pipeline.py
